@@ -21,5 +21,9 @@ From this dump, we should be able to grab the timestamp when the script logged i
 ## Hostname  
 
 - We should be able to grab the hostname from the cli prompt.  
-`switch>en` 
-'switch#`  
+
+`switch>en`   
+
+or  
+
+`switch#`  
